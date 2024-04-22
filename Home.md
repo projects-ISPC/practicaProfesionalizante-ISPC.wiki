@@ -1,1 +1,10 @@
-Nuestra plataforma consiste en una librería en línea, disponible tanto como sitio web como aplicación móvil. Proporcionamos a los usuarios acceso a un amplio catálogo de libros disponibles para su compra. Tanto en la web como en la app móvil, los usuarios pueden explorar nuestro catálogo, aplicar filtros personalizados para una búsqueda más eficiente y encontrar información detallada sobre cada libro. Además de la compra de libros, ofrecemos opciones de envío para mayor comodidad. Mantenemos un historial de compras para que los usuarios puedan realizar un seguimiento de sus pedidos anteriores y también les brindamos la opción de crear perfiles personales, donde pueden gestionar sus datos personales y preferencias de lectura.
+<h2>Librería Franklin</h2>
+
+<p>Nuestra plataforma consiste en una librería en línea, disponible tanto como sitio web como aplicación móvil. Proporcionamos a los usuarios acceso a un amplio catálogo de libros disponibles para su compra. Tanto en la web como en la app móvil, los usuarios pueden explorar nuestro catálogo, aplicar filtros personalizados para una búsqueda más eficiente y encontrar información detallada sobre cada libro. Además de la compra de libros, ofrecemos opciones de envío para mayor comodidad. Mantenemos un historial de compras para que los usuarios puedan realizar un seguimiento de sus pedidos anteriores y también les brindamos la opción de crear perfiles personales, donde pueden gestionar sus datos personales y preferencias de lectura.</p>
+
+***
+
+<a href='https://docs.google.com/document/d/1LtDdFU92bnC9JfbDalYzzKQfU7brhtlf/edit?usp=sharing&ouid=100014269401658648669&rtpof=true&sd=true'>Documentación IEEE-830</a>
+<br>
+<a href='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/wiki/Sprint-0'>Sprint 0</a>
+<br>
