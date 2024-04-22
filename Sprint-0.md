@@ -17,8 +17,6 @@ Además, hemos decidido utilizar un documento compartido para realizar una lluvi
 <p>Se revisaron los diagramas de la Base de Datos, el DER el MER y de Casos de Uso de la aplicación Web y de la aplicación Mobile. Se establecieron las coincidencias para crear diagramas en común y se identificaron las diferencias para ser corregidas.
 <br>
 Procederemos a crear una única Base de Datos para ser consumida por ambas aplicaciones, con los endpoints correspondientes. Se realizan los cambios pertinentes en los diagramas de Casos de Uso, DER y MER.</p>
-<br>
-<br>
 <h2> Daily </h2>
 <p><b>22 de abril 2024</b> <i>(reunión entre Natalin y Andrea)</i></p>
 <br>
