@@ -9,14 +9,19 @@
 <br>
 Además, hemos decidido utilizar un documento compartido para realizar una lluvia de ideas sobre las historias de usuario, facilitando su evaluación y distribución en los sprints futuros.
 </p>
+
 <h2> Daily </h2>
-<p><b>21 de abril 2024</b> <i>(reunión entre Daniel y Andrea)</i></p>
+<p><b>21 de abril 2024</b></p>
 <p>Se revisaron los diagramas de la Base de Datos, el DER el MER y de Casos de Uso de la aplicación Web y de la aplicación Mobile. Se establecieron las coincidencias para crear diagramas en común y se identificaron las diferencias para ser corregidas.
 <br>
 Procederemos a crear una única Base de Datos para ser consumida por ambas aplicaciones, con los endpoints correspondientes. Se realizan los cambios pertinentes en los diagramas de Casos de Uso, DER y MER.</p>
+
 <h2> Daily </h2>
-<p><b>22 de abril 2024</b> <i>(reunión entre Natalin y Andrea)</i></p>
+<p><b>22 de abril 2024</b></p>
 <p>Se revisaron los archivos de Figma de la aplicación web y de la aplicación mobile. Se detectaron algunas diferencias de estilo (paleta de color, tipografía) que deberemos corregir para unificar ambos estilos (color de botones por ejemplo).
 En la aplicación web faltaría agregar una vista para Contacto. 
 Se agregaron capturas de pantalla de la aplicación web al documento ieee830.</p>
 
+<h2> Daily </h2>
+<p><b>23 de abril 2024</b></p>
+<p>En la reunión de hoy, se completó el mapa del sitio solicitado, que servirá como una guía clara para los objetivos de la página web y la aplicación móvil. Este mapa proporcionará una estructura sólida para la navegación y la experiencia del usuario, asegurando coherencia y claridad en todo el proyecto.</p>
