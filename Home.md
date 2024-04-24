@@ -1,6 +1,17 @@
-<h2>Librería Franklin</h2>
+<h1>Librería Franklin</h1>
 
 <p>Nuestra plataforma consiste en una librería en línea, disponible tanto como sitio web como aplicación móvil. Proporcionamos a los usuarios acceso a un amplio catálogo de libros disponibles para su compra. Tanto en la web como en la app móvil, los usuarios pueden explorar nuestro catálogo, aplicar filtros personalizados para una búsqueda más eficiente y encontrar información detallada sobre cada libro. Además de la compra de libros, ofrecemos opciones de envío para mayor comodidad. Mantenemos un historial de compras para que los usuarios puedan realizar un seguimiento de sus pedidos anteriores y también les brindamos la opción de crear perfiles personales, donde pueden gestionar sus datos personales y preferencias de lectura.</p>
+
+***
+
+<h3>👩‍💻 El Equipo 👨‍💻</h3>
+<li><b>Andrea Caligiuri: </b><i>desarrolladora</i></li>
+<li><b>Estefanía Muriel Santana Fagnani: </b><i>desarrolladora</i></li>
+<li><b>Giuliana Dealbera Etchechoury: </b><i>desarrolladora y Scrum Master</i></li>
+<li><b>Leonardo Cuestas Manthai: </b><i>desarrollador</i></li>
+<li><b>Mario Daniel Ledesma: </b><i>desarrollador</i></li>
+<li><b>Natalin Gisele Acuña: </b><i>desarrolladora</i></li>
+<li><b>Viviana Lucia Bianco: </b><i>desarrolladora</i></li>
 
 ***
 
