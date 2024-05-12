@@ -18,7 +18,10 @@
 <h3>💻 Enlaces Importantes 💻</h3>
 <a href='https://docs.google.com/document/d/1LtDdFU92bnC9JfbDalYzzKQfU7brhtlf/edit?usp=sharing&ouid=100014269401658648669&rtpof=true&sd=true'>Documentación IEEE-830</a>
 <br>
+<a href='https://www.canva.com/design/DAGDQecNHI8/qgOOj1ytQAU1K2l3ef3Ykw/edit?utm_content=DAGDQecNHI8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton'>Retrospectives</a>
+<br>
 <a href='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/wiki/Sprint-0'>Sprint 0</a>
 <br>
 <a href='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/wiki/Sprint-1'>Sprint 1</a>
+
 
