@@ -30,10 +30,10 @@ Se agregaron capturas de pantalla de la aplicación web al documento ieee830.</p
 <p><b>23 de abril 2024</b></p>
 <p>En esta sesión, todos los integrantes tuvieron la oportunidad de compartir el estado de sus actividades y discutir cualquier situación relevante. Se realizó un análisis exhaustivo de cada User Story potencial agregada al documento compartido, seleccionando aquellas que serán incluidas en el Sprint 0 para su posterior incorporación al repositorio. Además, se evaluaron las propuestas de mejoras presentadas por el subgrupo encargado de verificar tanto la aplicación web como la aplicación móvil. Estas propuestas fueron añadidas al documento IEEE830 para su consideración y seguimiento.</p>
 
-<h2>Retrospectiva del Sprint</h2>
+<h2>Retrospective Sprint</h2>
 <p><b>28 de abril de 2024</b></p>
 <p>
-  Durante los últimos dos días, utilizamos un pizarrón en Canva para que cada miembro del equipo pudiera reflexionar sobre el sprint y responder a las siguientes preguntas:
+  Durante los últimos dos días, utilizamos un <a href='https://www.canva.com/design/DAGDQecNHI8/qgOOj1ytQAU1K2l3ef3Ykw/edit?utm_content=DAGDQecNHI8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton'>pizarrón en Canvas</a> para que cada miembro del equipo pudiera reflexionar sobre el sprint y responder a las siguientes preguntas: 
   <ul>
     <li>¿Qué funcionó bien?</li>
     <li>¿Qué aspectos podríamos mejorar?</li>
@@ -46,3 +46,8 @@ Se agregaron capturas de pantalla de la aplicación web al documento ieee830.</p
     <li>Reservar los últimos tres días del sprint para la finalización de tareas pendientes y el apoyo mutuo entre los miembros del equipo.</li>
   </ul>
 </p>
+
+<h2>Tareas asignadas</h2>
+<img src='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/assets/96992783/86ec576c-5340-4268-ae14-1230d7a20414' alt='Tareas asignadas' width='35%'>
+
+
