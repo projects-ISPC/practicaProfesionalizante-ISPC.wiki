@@ -26,6 +26,10 @@
 <br>
 <a href='https://www.figma.com/file/BfeJbWX26REKPjt1GiJDuI/Libreria-app-(2024)?type=design&node-id=0-1&mode=design'>Prototipo en Figma de la app móbil</a>
 <br>
+<a href='https://github.com/proyectos-tsdwad/integrador-modulo-fullstack'>Proyecto app web anterior</a>
+<br>
+<a href='https://github.com/Proyectos-ISPC/proyecto-app-mobile'>Proyecto app móvil anterior</a>
+<br>
 <a href='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/wiki/Sprint-0'>Sprint 0</a>
 <br>
 <a href='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/wiki/Sprint-1'>Sprint 1</a>
