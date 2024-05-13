@@ -18,11 +18,13 @@
 <h3>💻 Enlaces Importantes 💻</h3>
 <a href='https://docs.google.com/document/d/1LtDdFU92bnC9JfbDalYzzKQfU7brhtlf/edit?usp=sharing&ouid=100014269401658648669&rtpof=true&sd=true'>Documentación IEEE-830</a>
 <br>
-<a href='https://www.canva.com/design/DAGDQecNHI8/qgOOj1ytQAU1K2l3ef3Ykw/edit?utm_content=DAGDQecNHI8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton'>Retrospectives</a>
+<a href='https://github.com/orgs/projects-ISPC/projects/1/views/1'>Tablero Kanban del proyecto </a>
 <br>
-<a href='https://www.figma.com/file/4ZQ4G8yNCN6mw6RVmMwonF/Libreria-web-(2024)?type=design&node-id=0-1&mode=design'>Figma app web</a>
+<a href='https://www.canva.com/design/DAGDQecNHI8/qgOOj1ytQAU1K2l3ef3Ykw/edit?utm_content=DAGDQecNHI8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton'>Retrospectives en Canvas</a>
 <br>
-<a href='https://www.figma.com/file/BfeJbWX26REKPjt1GiJDuI/Libreria-app-(2024)?type=design&node-id=0-1&mode=design'>Figma app móbil</a>
+<a href='https://www.figma.com/file/4ZQ4G8yNCN6mw6RVmMwonF/Libreria-web-(2024)?type=design&node-id=0-1&mode=design'>Prototipo en Figma de la app web</a>
+<br>
+<a href='https://www.figma.com/file/BfeJbWX26REKPjt1GiJDuI/Libreria-app-(2024)?type=design&node-id=0-1&mode=design'>Prototipo en Figma de la app móbil</a>
 <br>
 <a href='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/wiki/Sprint-0'>Sprint 0</a>
 <br>
