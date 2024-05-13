@@ -41,3 +41,7 @@ Como acción resultante de esta reunión, se asignaron tareas específicas relac
 <li>Primero, se decidió posponer las historias de usuario relacionadas con las pruebas y la accesibilidad para el próximo sprint. Esta decisión se basó en consideraciones de tiempo y en la necesidad de establecer una conexión completa con la base de datos. </li>
 <li>Segundo, se procedió a actualizar las etiquetas en el tablero Kanban para reflejar estos cambios. Mantener el tablero Kanban actualizado es esencial para una gestión eficaz del proyecto, ya que proporciona una visualización clara del trabajo pendiente y ayuda al equipo a mantenerse organizado y enfocado en sus objetivos.</li>
 </ul></p>
+
+<h2>Tareas asignadas</h2>
+<img src='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/assets/96992783/54118297-47b9-488f-8815-cca7d4b8074d' alt='Tareas asignadas' width='50%'>
+
