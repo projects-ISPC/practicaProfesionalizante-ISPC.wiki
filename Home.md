@@ -20,6 +20,10 @@
 <br>
 <a href='https://www.canva.com/design/DAGDQecNHI8/qgOOj1ytQAU1K2l3ef3Ykw/edit?utm_content=DAGDQecNHI8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton'>Retrospectives</a>
 <br>
+<a href='https://www.figma.com/file/4ZQ4G8yNCN6mw6RVmMwonF/Libreria-web-(2024)?type=design&node-id=0-1&mode=design'>Figma app web</a>
+<br>
+<a href='https://www.figma.com/file/BfeJbWX26REKPjt1GiJDuI/Libreria-app-(2024)?type=design&node-id=0-1&mode=design'>Figma app móbil</a>
+<br>
 <a href='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/wiki/Sprint-0'>Sprint 0</a>
 <br>
 <a href='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/wiki/Sprint-1'>Sprint 1</a>
