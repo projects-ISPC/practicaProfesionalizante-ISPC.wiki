@@ -7,8 +7,13 @@
 <li><b>Comunicación:</b> Consideramos que una comunicación efectiva es fundamental. Por lo tanto, hemos optado por mantener una comunicación constante a través de WhatsApp. Además, dividiremos las tareas en grupos más pequeños, permitiendo que cada equipo decida su método de comunicación preferido, con WhatsApp y Google Meet como opciones principales. Para decisiones importantes, se convocará a todos los miembros a una reunión a través de Google Meet.</li>
 <li><b>Entregas:</b> Acordamos realizar entregas parciales dentro de plazos realistas. También es requisito en GitHub que cada cambio sea revisado y aprobado por otros miembros del equipo, garantizando así la coherencia del trabajo final.</li>
 </ul>
-Además, hemos decidido utilizar un documento compartido para realizar una lluvia de ideas sobre las User Story, facilitando su evaluación y distribución en los sprints futuros.
-</p>
+Además, hemos decidido utilizar un documento compartido para realizar una lluvia de ideas sobre las User Story, facilitando su evaluación y distribución en los sprints futuros. También se decidió que las User Story tengan el número otorgado por github para evitar duplicaciones.
+</p> 
+<br>
+<br>
+<p><b>El esquema de branching decido es:</b>
+<br>
+main ← DEVELOP ← USx ← USx-Nombre del integrante asignado <i>(en caso de que hayan 2 o más integrantes asignados a una misma US)</i></p>
 
 <h2>Daily </h2>
 <p><b>21 de abril 2024</b></p>
