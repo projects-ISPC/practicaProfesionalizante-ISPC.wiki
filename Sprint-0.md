@@ -53,6 +53,6 @@ Se agregaron capturas de pantalla de la aplicación web al documento ieee830.</p
 </p>
 
 <h2>Tareas asignadas</h2>
-<img src='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/assets/96992783/20a87dda-a99a-42a7-8e2d-bd0aa02d9dbd' alt='Tareas asignadas' width='40%'>
+<img src='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/assets/96992783/20a87dda-a99a-42a7-8e2d-bd0aa02d9dbd' alt='Tareas asignadas' width='50%'>
 
 
