@@ -24,7 +24,7 @@
 <br>
 <a href='https://www.figma.com/file/4ZQ4G8yNCN6mw6RVmMwonF/Libreria-web-(2024)?type=design&node-id=0-1&mode=design'>Prototipo en Figma de la app web</a>
 <br>
-<a href='https://www.figma.com/file/BfeJbWX26REKPjt1GiJDuI/Libreria-app-(2024)?type=design&node-id=0-1&mode=design'>Prototipo en Figma de la app móbil</a>
+<a href='https://www.figma.com/file/BfeJbWX26REKPjt1GiJDuI/Libreria-app-(2024)?type=design&node-id=0-1&mode=design'>Prototipo en Figma de la app móvil</a>
 <br>
 <a href='https://github.com/proyectos-tsdwad/integrador-modulo-fullstack'>Proyecto app web anterior</a>
 <br>
