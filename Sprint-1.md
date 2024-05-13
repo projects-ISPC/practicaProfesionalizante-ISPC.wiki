@@ -43,5 +43,5 @@ Como acción resultante de esta reunión, se asignaron tareas específicas relac
 </ul></p>
 
 <h2>Tareas asignadas</h2>
-<img src='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/assets/96992783/54118297-47b9-488f-8815-cca7d4b8074d' alt='Tareas asignadas' width='70%'>
+<img src='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/assets/96992783/54118297-47b9-488f-8815-cca7d4b8074d' alt='Tareas asignadas' width='85%'>
 
