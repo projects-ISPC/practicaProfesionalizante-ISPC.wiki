@@ -65,7 +65,7 @@ Como acción resultante de esta reunión, se asignaron tareas específicas relac
   <li>Poner fechas límite por prioridades y no por User Stories.</li>
   <li>Crear 5 etapas dentro del sprint:
     <ol>
-      <li>Etapa de estudio</li>
+      <li>Etapa de repaso</li>
       <li>Etapa de P0</li>
       <li>Etapa de P1</li>
       <li>Etapa de P2</li>
