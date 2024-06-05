@@ -1,5 +1,4 @@
 <h2>Planning Sprint</h2>
-
 <b>29 de abril 2024</b>
 <p> En el desarrollo de nuestra primera reunión grupal del sprint, nos enfocamos en analizar, modificar y eliminar las User Story cargadas en el documento compartido para el sprint actual. Durante el análisis de las User Story, se les asignaron prioridades teniendo en cuenta su independencia y la secuencia requerida, así como plazos de entrega. Además, se asignaron los integrantes responsables de su implementación, con la intención principal de permitir que cada miembro del equipo participe tanto en el front end como en el back end. Estas asignaciones podrán ser ajustadas posteriormente según las aptitudes y la complejidad de cada User Story en el sprint.
 <br>
@@ -43,7 +42,7 @@ Como acción resultante de esta reunión, se asignaron tareas específicas relac
 </ul></p>
 
 <h2>Review Sprint</h2>
-<p><b>17 de mayo de 2024</b></p>
+<p><b>17 de mayo 2024</b></p>
 <p>El día de hoy tuvimos una reunión con la profesora donde se mostraron los avances del proyecto y se comentaron los planes a futuro. La profesora nos preguntó sobre las mejoras realizadas en relación al proyecto anterior y nos solicitó crear un CRUD de producto para el próximo sprint.</p>
 <p>Además, tuvimos la oportunidad de ver la review de otro equipo, de la cual sacamos algunas ideas para implementar en nuestro proyecto:</p>
 <ul>
@@ -52,7 +51,7 @@ Como acción resultante de esta reunión, se asignaron tareas específicas relac
 </ul>
 
 <h2>Retrospective Sprint</h2>
-<p><b>20 de mayo de 2024</b></p>
+<p><b>20 de mayo 2024</b></p>
 <p>Durante los últimos dos días, utilizamos un <a href='https://www.canva.com/design/DAGDQecNHI8/qgOOj1ytQAU1K2l3ef3Ykw/edit?utm_content=DAGDQecNHI8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton'>pizarrón en Canvas</a> para que cada miembro del equipo pudiera reflexionar sobre el sprint y responder a las siguientes preguntas:</p>
 <ul>
   <li>¿Qué funcionó bien?</li>
@@ -61,8 +60,8 @@ Como acción resultante de esta reunión, se asignaron tareas específicas relac
 </ul>
 <p>En la reunión del día de hoy, revisamos las respuestas de todos los miembros del equipo y discutimos las lecciones aprendidas y las áreas de mejora identificadas. Como resultado, se tomaron las siguientes decisiones para mejorar la eficiencia y la calidad del próximo sprint:</p>
 <ul>
-  <li>Continuar usando las prioridades en las User Stories.</li>
-  <li>Poner fechas límite por prioridades y no por User Stories.</li>
+  <li>Continuar usando las prioridades en las User Story.</li>
+  <li>Poner fechas límite por prioridades y no por User Story.</li>
   <li>Crear 5 etapas dentro del sprint:
     <ol>
       <li>Etapa de repaso</li>
@@ -72,7 +71,7 @@ Como acción resultante de esta reunión, se asignaron tareas específicas relac
       <li>Etapa de refinamiento final</li>
     </ol>
   </li>
-  <li>No comenzar las User Stories de una prioridad si quedan pendientes de la prioridad anterior, permitiendo que quienes están libres ayuden a los que tienen conflictos, fomentando el compañerismo.</li>
+  <li>No comenzar las User Story de una prioridad si quedan pendientes de la prioridad anterior, permitiendo que quienes están libres ayuden a los que tienen conflictos, fomentando el compañerismo.</li>
 </ul>
 
 <h2>Tareas asignadas</h2>
