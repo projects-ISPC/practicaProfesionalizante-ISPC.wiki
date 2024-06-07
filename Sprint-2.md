@@ -35,4 +35,5 @@
 <p></p>
 
 <h2>Tareas asignadas</h2>
-<img src=''>
+<img src='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/assets/96992783/0baa66dd-8d3a-4d43-ab6d-4e3e171b3b27' width='80%'>
+
