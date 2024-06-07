@@ -31,7 +31,7 @@
 <p></p>
 
 <h2>Retrospective Sprint</h2>
-<p><b> de mayo 2024</b></p>
+<p><b>09 de mayo 2024</b></p>
 <p></p>
 
 <h2>Tareas asignadas</h2>
