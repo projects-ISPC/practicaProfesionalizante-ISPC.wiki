@@ -34,4 +34,7 @@
 <br>
 <a href='https://github.com/projects-ISPC/practicaProfesionalizante-ISPC/wiki/Sprint-1'>Sprint 1</a>
 
+***
+<h3>📈 Elevator Pitch 📈</h3>
+<a href="https://drive.google.com/file/d/1iLOBuJrELsS2KNmEA1IhwATkZi5d6BGb/view?usp=drive_link">Video Elevator Pitch del proyecto Librería Franklin</a>
 
