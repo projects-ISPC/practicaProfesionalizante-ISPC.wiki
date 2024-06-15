@@ -1,1 +1,1 @@
-[Video Elevator Pitch del proyecto Librería Franklin](https://drive.google.com/file/d/1iLOBuJrELsS2KNmEA1IhwATkZi5d6BGb/view?usp=drive_link)
+[Video Elevator Pitch del proyecto Librería Franklin](https://drive.google.com/file/d/1iLOBuJrELsS2KNmEA1IhwATkZi5d6BGb/view?usp=sharing)
