@@ -36,5 +36,7 @@
 
 ***
 <h3>📈 Elevator Pitch 📈</h3>
-<a href="https://drive.google.com/file/d/1iLOBuJrELsS2KNmEA1IhwATkZi5d6BGb/view?usp=drive_link">Video Elevator Pitch del proyecto Librería Franklin</a>
+<a href="https://drive.google.com/file/d/1iLOBuJrELsS2KNmEA1IhwATkZi5d6BGb/view?usp=sharing">Video Elevator Pitch del proyecto Librería Franklin</a>
+
+
 
